@@ -1,16 +1,16 @@
 name: Build and Deploy
-# Controls when the action will run. Workflow runs when manually triggered using the UI or API.
+
 on:
+  push:
+    branches:
+      - main
   workflow_dispatch:
-    # Inputs the workflow accepts.
     inputs:
       reason:
-        # Friendly description to be shown in the UI
         description: 'Why do you deploy?'
-        # Default value if no value is explicitly provided
         default: 'update website to latest state'
-        # Input has to be provided for the workflow to run
         required: true
+
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
@@ -18,7 +18,12 @@ jobs:
       - name: Checkout 🛎️
         uses: actions/checkout@v4
 
-      - name: Install and Build 🔧 # This example project is built using npm and outputs the result to the 'build' folder. Replace with the commands required to build your project, or remove this step entirely if your site is pre-built.
+      - name: Setup Node 🔧
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install and Build 🔧
         run: |
           npm install
           npm run build
@@ -26,5 +31,5 @@ jobs:
       - name: Deploy 🚀
         uses: JamesIves/github-pages-deploy-action@v4
         with:
-          branch: gh-pages # The branch the action should deploy to.
-          folder: build # The folder the action should deploy.
+          branch: gh-pages
+          folder: dist
