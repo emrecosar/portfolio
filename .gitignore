@@ -23,4 +23,7 @@ yarn-error.log*
 .history/
 
 # intellij idea
-./idea
+.idea/
+
+# vite build output
+/dist
