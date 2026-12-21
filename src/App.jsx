@@ -3,16 +3,22 @@ import Header from './Components/Header';
 import About from './Components/About';
 import './App.css';
 
-function App() {
-  const [resumeData, setResumeData] = useState({});
+function App({ initialData }) {
+  const [resumeData, setResumeData] = useState(
+    initialData
+    ?? (typeof window !== 'undefined' ? window.__RESUME_DATA__ : null)
+    ?? {}
+  );
 
   useEffect(() => {
-    fetch('/resumeData.json')
-      .then(res => res.json())
-      .then(
-        (result) => setResumeData(result),
-        (error) => console.log(error)
-      );
+    if (Object.keys(resumeData).length === 0) {
+      fetch('/resumeData.json')
+        .then(res => res.json())
+        .then(
+          (result) => setResumeData(result),
+          (error) => console.log(error)
+        );
+    }
   }, []);
 
   return (
