@@ -1,5 +1,20 @@
 # Changelog
 
+## [2.1.0] - 2026-12-21
+
+### Changed
+- Header height: fixed 800px → 100vh (full viewport)
+- Font: replaced OpenSans with Inter (self-hosted via `@fontsource/inter`) across header, nav, and about section
+- About section: centered text, max-width 720px for readability, improved font size and line height
+- New background photo: Mt. Fuji, Japan (personal, film photography)
+- Updated bio: Option C — concise, DORA metrics + AI era focus, 15+ years
+
+### Removed
+- Footer component (social links already in header, "Design by Styleshout" credit removed)
+- Top navigation bar (Home/About links — not needed on a one-pager)
+
+---
+
 ## [2.0.0] - 2026-12-21
 
 ### Changed
