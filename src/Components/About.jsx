@@ -1,38 +1,48 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 
 function About({ data }) {
+  const sectionRef = useRef(null);
+
+  useEffect(() => {
+    const el = sectionRef.current;
+    if (!el) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          el.classList.add('is-visible');
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.15 }
+    );
+
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [data]);
+
   if (!data) return null;
 
-  const { name, image, bio, joy, address, email, resumedownload } = data;
-  const profilepic = 'images/' + image;
+  const { bio, joy, social } = data;
+
+  const networks = social.map(network => (
+    <li key={network.name}>
+      <a href={network.url} target="_blank" rel="noopener noreferrer" aria-label={network.name}>
+        <i className={network.className}></i>
+      </a>
+    </li>
+  ));
 
   return (
-    <section id="about">
+    <section id="about" ref={sectionRef} className="fade-in-section">
       <div className="row">
-        <div className="three columns">
-          <img className="profile-pic" src={profilepic} alt="Emre-Cosar-Profile" />
-        </div>
-        <div className="nine columns main-col">
+        <div className="twelve columns main-col">
           <h2>About Me</h2>
           <p>{bio}</p>
           <p>{joy}</p>
-          <div className="row">
-            <div className="columns contact-details">
-              <h2>Contact Details</h2>
-              <p className="address">
-                <span>{name}</span><br />
-                <span>{address.city}</span><br />
-                <span>{email}</span>
-              </p>
-            </div>
-            <div className="columns download">
-              <p>
-                <a href={resumedownload} className="button" target="_blank" rel="noopener noreferrer">
-                  <i className="fa fa-download"></i>Download Resume
-                </a>
-              </p>
-            </div>
-          </div>
+          <ul className="social">
+            {networks}
+          </ul>
         </div>
       </div>
     </section>

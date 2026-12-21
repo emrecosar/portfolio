@@ -18,7 +18,48 @@
 /* a. General Styles
 /* ------------------------------------------------------------------ */
 
-body { background: #0f0f0f; }
+body { background: #161415; }
+
+/* ------------------------------------------------------------------ */
+/* Animations
+/* ------------------------------------------------------------------ */
+
+@keyframes fadeInDown {
+   from { opacity: 0; transform: translateY(-20px); }
+   to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInUp {
+   from { opacity: 0; transform: translateY(20px); }
+   to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+   from { opacity: 0; }
+   to   { opacity: 1; }
+}
+
+.animate-fade-in-down {
+   animation: fadeInDown 0.8s ease both;
+}
+.animate-fade-in-up {
+   animation: fadeInUp 0.8s ease both;
+}
+.animate-fade-in {
+   animation: fadeIn 1s ease both;
+}
+.animate-delay-1 { animation-delay: 0.2s; }
+.animate-delay-2 { animation-delay: 0.4s; }
+.animate-delay-3 { animation-delay: 0.6s; }
+
+/* scroll-triggered fade in */
+.fade-in-section {
+   opacity: 0;
+   transform: translateY(24px);
+   transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.fade-in-section.is-visible {
+   opacity: 1;
+   transform: translateY(0);
+}
 
 /* ------------------------------------------------------------------ */
 /* b. Header Styles
@@ -26,42 +67,48 @@ body { background: #0f0f0f; }
 
 header {
    position: relative;
-   height: 800px;
+   height: 100vh;
    min-height: 500px;
    width: 100%;
-   background: #161415 url(../images/header-background.webp) no-repeat top center;
+   background: #161415 url(../images/header-background.jpg) no-repeat top center;
    background-size: cover !important;
 	-webkit-background-size: cover !important;
    text-align: center;
    overflow: hidden;
 }
 
-/* vertically center banner section */
+/* dark gradient overlay at top for text readability */
 header:before {
    content: '';
-   display: inline-block;
-   vertical-align: middle;
-   height: 100%;
+   position: absolute;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 55%;
+   background: linear-gradient(to bottom, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0) 100%);
+   z-index: 0;
 }
 header .banner {
-   display: inline-block;
-   vertical-align: middle;
+   display: block;
+   position: relative;
+   z-index: 1;
    margin: 0 auto;
    width: 85%;
+   padding-top: 40px;
    padding-bottom: 30px;
    text-align: center;
 }
 
 header .banner-text { width: 100%; }
 header .banner-text h1 {
-   font: 90px/1.1em 'opensans-bold', sans-serif;
+   font: 700 90px/1.1em 'Inter', 'opensans-bold', sans-serif;
    color: #fff;
    letter-spacing: -2px;
    margin: 0 auto 18px auto;
    text-shadow: 0px 1px 3px rgba(0, 0, 0, .8);
 }
 header .banner-text h2 {
-   font: 18px/1.9em 'opensans-bold', sans-serif;
+   font: 600 18px/1.9em 'Inter', 'opensans-bold', sans-serif;
    color: #fff;
    margin: 0 auto;
    width: 70%;
@@ -101,6 +148,7 @@ header .scrolldown a {
    margin-left: -29px;
    color: #fff;
    display: block;
+   z-index: 1;
    height: 42px;
    width: 42px;
    font-size: 42px;
@@ -125,7 +173,7 @@ header .scrolldown a:hover { color: #11ABB0; }
 
 /* nav-wrap */
 #nav-wrap {
-   font: 12px 'opensans-bold', sans-serif;
+   font: 600 12px 'Inter', 'opensans-bold', sans-serif;
    width: 100%;
    text-transform: uppercase;
    letter-spacing: 2.5px;
@@ -182,9 +230,9 @@ ul#nav li.current a { color: #F06000; }
 /* ------------------------------------------------------------------ */
 
 #about {
-   background: #2B2B2B;
+   background: #161415;
    padding-top: 96px;
-   padding-bottom: 66px;
+   padding-bottom: 96px;
    overflow: hidden;
 }
 
@@ -192,14 +240,35 @@ ul#nav li.current a { color: #F06000; }
 #about a:hover, #about a:focus { color: #11ABB0; }
 
 #about h2 {
-   font: 22px/30px 'opensans-bold', sans-serif;
+   font: 700 22px/30px 'Inter', 'opensans-bold', sans-serif;
    color: #fff;
-   margin-bottom: 12px;
+   margin-bottom: 16px;
 }
 #about p {
-   line-height: 30px;
+   font: 400 17px/1.9em 'Inter', sans-serif;
    color: #ccc;
+   max-width: 720px;
+   margin: 0 auto 16px auto;
 }
+#about .main-col {
+   text-align: center;
+   padding-right: 0;
+}
+#about .social {
+   display: flex;
+   justify-content: center;
+   flex-wrap: wrap;
+   gap: 24px;
+   margin: 24px 0 0 0;
+   padding: 0;
+   font-size: 28px;
+   list-style: none;
+}
+#about .social li {
+   list-style: none;
+}
+#about .social li a { color: #aaa; }
+#about .social li a:hover { color: #11ABB0; }
 #about .profile-pic {
    position: relative;
    width: 120px;

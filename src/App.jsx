@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import Header from './Components/Header';
 import About from './Components/About';
-import Footer from './Components/Footer';
 import './App.css';
 
 function App() {
@@ -22,7 +21,6 @@ function App() {
       <main>
         <About data={resumeData.main} />
       </main>
-      <Footer data={resumeData.main} />
     </div>
   );
 }
