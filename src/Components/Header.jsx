@@ -20,7 +20,7 @@ function Header({ data }) {
       </div>
 
       <p className="scrolldown">
-        <Link to="about" spy={true} smooth={true} duration={500}>
+        <Link to="about" spy={true} smooth={true} duration={500} href="#about">
           <i className="icon-down-circle"></i>
         </Link>
       </p>
