@@ -2,33 +2,47 @@
 
 # Emre Cosar Portfolio
 
-This repository holds and serves the source code of [emrecosar.com](https://emrecosar.com).
-Content is publicly available and hosted in GitHub.
-Domain is owned by the owner.
-DNS and networking configurations are controlled by CloudFlare.
+Personal portfolio website served at [emrecosar.com](https://emrecosar.com).
 
-## How to code, run and deploy?
+Source code hosted on GitHub. Domain owned by Emre Cosar. DNS and networking via Cloudflare.
 
-This project was bootstrapped with [Create React App](https://github.com/facebookincubator/create-react-app).
+## Stack
 
-### Prerequisite
+- **React 18** + Vite
+- **gh-pages** for deployment to GitHub Pages
+- **Cloudflare** for DNS → emrecosar.com
+- **Google Analytics** via react-ga4
 
-* `node v20`
-  * Better to use it with `nvm`
-* `git`
+## Prerequisites
 
-### How to run?
+- Node 20 (`nvm` recommended)
+- git
 
-* `git clone git@github.com:emrecosar/portfolio.git`
-* `npm install` to install dependencies
-* `npm start` -> to run locally
+## Run locally
 
-### How to build and deploy?
+```bash
+git clone git@github.com:emrecosar/portfolio.git
+npm install
+npm run dev
+```
 
-* `npm run build` to build the production ready bundle
-* `npm run deploy` to deploy to your github pages directly (configure package.json's homepage attribute and SEO/DNS related URLs)
-OR
-* deploy the application to the website via manually triggered [github action](https://github.com/emrecosar/portfolio/actions)
+## Build and deploy
 
-### First Impression From
-<a href="https://github.com/tbakerx/react-resume-template">Tim Baker's react template project</a>
+```bash
+npm run build     # build production bundle to /dist
+npm run deploy    # build + push to gh-pages branch
+```
+
+Or trigger the [GitHub Action](https://github.com/emrecosar/portfolio/actions) manually.
+
+## Content
+
+All site content (bio, social links, highlights) lives in `public/resumeData.json`. Edit that file to update content without touching components.
+
+## Agent instructions
+
+See [CLAUDE.md](./CLAUDE.md) for AI agent guidance.
+
+## Changelog
+
+See [CHANGELOG.md](./CHANGELOG.md).

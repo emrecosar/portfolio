@@ -1,41 +1,25 @@
 {
   "name": "portfolio",
-  "version": "1.7.0",
+  "version": "2.0.0",
   "private": true,
   "homepage": "https://emrecosar.com",
   "dependencies": {
     "gh-pages": "^6.1.1",
-    "react": "^17.0.2",
-    "react-dom": "^17.0.2",
-    "react-ga4": "^2.1.0",
-    "react-scripts": "^5.0.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-ga4": "^3.0.1",
     "react-scroll": "^1.9.0"
   },
   "devDependencies": {
-    "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
-    "ansi-regex": ">=5.0.1",
-    "immer": ">=9.0.6",
-    "node-notifier": ">=8.0.1",
-    "react-dev-utils": ">=11.0.4"
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.0"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test --env=jsdom",
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d build",
-    "eject": "react-scripts eject"
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
+    "deploy": "gh-pages -d dist"
   }
 }
