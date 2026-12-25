@@ -12,6 +12,7 @@
     "react-scroll": "^1.9.0"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.1",
     "@vitejs/plugin-react": "^4.3.1",
     "vite": "^5.4.0"
   },
@@ -21,6 +22,8 @@
     "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist/server && node scripts/prerender.mjs",
     "preview": "vite preview",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+    "deploy": "gh-pages -d dist",
+    "test": "npm run build && playwright test",
+    "test:only": "playwright test"
   }
 }

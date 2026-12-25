@@ -27,3 +27,7 @@ yarn-error.log*
 
 # vite build output
 /dist
+
+# playwright
+/test-results
+/playwright-report
