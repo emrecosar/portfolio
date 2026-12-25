@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.1] - 2026-12-25
+
+### Fixed
+- Stylesheet URLs now include a content hash, so Cloudflare and browsers no longer serve outdated CSS after a release
+
+---
+
 ## [2.2.0] - 2026-12-25
 
 ### Added
