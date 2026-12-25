@@ -252,7 +252,7 @@ ul#nav li.current a { color: #F06000; }
 }
 #about .main-col {
    text-align: center;
-   padding-right: 0;
+   padding-right: 20px;
 }
 #about .social {
    display: flex;
@@ -263,6 +263,50 @@ ul#nav li.current a { color: #F06000; }
    padding: 0;
    font-size: 28px;
    list-style: none;
+}
+#about .joy {
+   color: #fff;
+   margin-top: 72px;
+}
+#about .descend {
+   position: relative;
+   display: block;
+   width: 48px;
+   height: 120px;
+   margin: 24px auto 0 auto;
+}
+/* the line */
+#about .descend::before {
+   content: '';
+   position: absolute;
+   top: 0;
+   bottom: 6px;
+   left: 50%;
+   width: 1px;
+   background: linear-gradient(transparent, #fff) no-repeat 0 0 / 1px 60px, rgba(255, 255, 255, 0.2);
+   animation: descend 3s ease-in-out infinite;
+}
+/* the arrowhead */
+#about .descend::after {
+   content: '';
+   position: absolute;
+   bottom: 6px;
+   left: 50%;
+   width: 10px;
+   height: 10px;
+   border: solid #fff;
+   border-width: 0 1px 1px 0;
+   transform: translateX(-4.5px) rotate(45deg);
+   opacity: 0.7;
+   transition: opacity 0.3s ease;
+}
+#about .descend:hover::after, #about .descend:focus::after { opacity: 1; }
+@keyframes descend {
+   from { background-position: 0 -60px, 0 0; }
+   to   { background-position: 0 120px, 0 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+   #about .descend::before { animation: none; background-position: 0 100%, 0 0; }
 }
 #about .social li {
    list-style: none;
@@ -280,7 +324,6 @@ ul#nav li.current a { color: #F06000; }
    width: 58.33333%;
    padding-top: 6px;
 }
-#about .main-col { padding-right: 5%; }
 #about .download .button {
    margin-top: 6px;
    background: #444;
@@ -293,6 +336,137 @@ ul#nav li.current a { color: #F06000; }
    margin-right: 15px;
    font-size: 20px;
 }
+
+
+/* ------------------------------------------------------------------ */
+/* Museum Wall: Stayed With Me + Daily Art
+/* ------------------------------------------------------------------ */
+
+.museum-wall {
+   background: #f3f0ea;
+   padding: 72px 24px;
+   overflow: hidden;
+}
+.museum-wall + .museum-wall { padding-top: 0; }
+#stayed-with-me { padding-bottom: 24px; }
+.museum-wall h2 {
+   font: 700 32px/1.25 'Inter', sans-serif;
+   letter-spacing: -0.02em;
+   color: #161415;
+   text-align: center;
+   margin: 0;
+}
+.museum-wall .artwork {
+   position: relative;
+   max-width: 960px;
+   margin: 0 auto;
+   padding: 56px 0;
+}
+.museum-wall .artwork img {
+   display: block;
+   width: auto;
+   max-width: min(640px, 100%);
+   height: auto;
+   max-height: 80vh;
+   margin: 0 auto 40px auto;
+   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+}
+.museum-wall .artwork .backdrop {
+   position: absolute;
+   top: 0;
+   left: 50%;
+   width: 100vw;
+   max-width: none;
+   height: 100%;
+   max-height: none;
+   margin: 0;
+   transform: translateX(-50%) scale(1.04);
+   object-fit: cover;
+   opacity: 0.22;
+   box-shadow: none;
+   -webkit-mask-image: linear-gradient(transparent, #000 30%, #000 70%, transparent);
+   mask-image: linear-gradient(transparent, #000 30%, #000 70%, transparent);
+}
+.museum-wall h3, .museum-wall .label { position: relative; }
+.museum-wall h3 {
+   font: 700 36px/1.15 'Inter', sans-serif;
+   font-size: clamp(36px, 7vw, 80px);
+   letter-spacing: -0.03em;
+   color: #161415;
+   text-align: center;
+   margin: 0 0 32px 0;
+}
+.museum-wall .has-image { padding: 48px 0 0 0; }
+.museum-wall .has-image h3 {
+   font-size: 24px;
+   letter-spacing: 0;
+   margin-bottom: 16px;
+}
+.museum-wall .label {
+   max-width: 420px;
+   margin: 0 auto;
+   text-align: center;
+}
+.museum-wall .label p {
+   font: 400 15px/1.6 'Inter', sans-serif;
+   color: #57524a;
+   margin: 0;
+}
+.museum-wall .label .artist { font-weight: 700; color: #161415; }
+.museum-wall .label .note { font-size: 17px; margin-top: 16px; }
+.museum-wall .label .more { font-weight: 600; margin-top: 24px; }
+.museum-wall .label .via { font-size: 13px; margin-top: 16px; }
+.museum-wall .favourites {
+   list-style: none;
+   max-width: 800px;
+   margin: 0 auto;
+   padding: 0;
+}
+.museum-wall .favourites li {
+   display: grid;
+   grid-template-columns: 180px 1fr;
+   align-items: baseline;
+   margin: 0;
+   padding: 32px 0;
+   border-top: 1px solid #d5cfc4;
+}
+.museum-wall .favourites li:last-child { border-bottom: 1px solid #d5cfc4; }
+.museum-wall .favourites h3 {
+   font-size: clamp(28px, 4vw, 40px);
+   text-align: left;
+   margin: 0 0 8px 0;
+}
+.museum-wall .favourites p {
+   font: 400 15px/1.6 'Inter', sans-serif;
+   color: #57524a;
+   margin: 0;
+}
+.museum-wall .favourites .kind { font-weight: 600; }
+.museum-wall .favourites .icon { display: block; font-size: 28px; line-height: 1.4; }
+.museum-wall .favourites .quote { font-size: 17px; color: #161415; margin-top: 12px; }
+.museum-wall .favourites .player {
+   display: block;
+   width: 100%;
+   max-width: 480px;
+   margin: 20px 0 32px 0;
+   border: 0;
+   border-radius: 12px;
+}
+@media only screen and (max-width: 600px) {
+   #about { padding-bottom: 48px; }
+   #about .joy { margin-top: 48px; }
+   .museum-wall { padding: 48px 24px; }
+   #stayed-with-me { padding-bottom: 8px; }
+   .museum-wall .artwork { padding: 32px 0; }
+   .museum-wall .has-image { padding: 32px 0 0 0; }
+   .museum-wall .artwork h3 { margin-bottom: 20px; }
+   .museum-wall .label .more { margin-top: 16px; }
+   .museum-wall .favourites li { grid-template-columns: 1fr; row-gap: 8px; }
+}
+.museum-wall a, .museum-wall a:visited { color: #161415; text-decoration: underline; }
+.museum-wall h3 a, .museum-wall h3 a:visited { text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.museum-wall a.artwork-link { display: block; text-decoration: none; }
+.museum-wall a.artwork-link:hover h3 { text-decoration: underline; }
 
 
 /* ------------------------------------------------------------------ */

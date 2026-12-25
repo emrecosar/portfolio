@@ -1,4 +1,5 @@
 import React, { useEffect, useRef } from 'react';
+import { Link } from 'react-scroll';
 
 function About({ data }) {
   const sectionRef = useRef(null);
@@ -39,10 +40,18 @@ function About({ data }) {
         <div className="twelve columns main-col">
           <h2>About Me</h2>
           <p>{bio}</p>
-          <p>{joy}</p>
           <ul className="social">
             {networks}
           </ul>
+          <p className="joy">{joy}</p>
+          <Link
+            className="descend"
+            to="stayed-with-me"
+            href="#stayed-with-me"
+            smooth={true}
+            duration={900}
+            aria-label="Things that stayed with me"
+          />
         </div>
       </div>
     </section>

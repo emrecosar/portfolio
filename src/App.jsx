@@ -1,6 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import Header from './Components/Header';
 import About from './Components/About';
+import StayedWithMe from './Components/StayedWithMe';
+import Favourites from './Components/Favourites';
+import DailyArt from './Components/DailyArt';
 import './App.css';
 
 function App({ initialData }) {
@@ -26,6 +29,9 @@ function App({ initialData }) {
       <Header data={resumeData.main} />
       <main>
         <About data={resumeData.main} />
+        <StayedWithMe items={resumeData.stayedWithMe} />
+        <Favourites items={resumeData.favourites} />
+        <DailyArt items={resumeData.dailyArt} />
       </main>
     </div>
   );
