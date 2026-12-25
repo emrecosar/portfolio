@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.2.0] - 2026-12-25
+
+### Added
+- "Things that stayed with me" section: Ragnar Kjartansson, *Epic Waste of Love and Understanding*
+- Favourites list (book, music, game, film) with quotes, links and a lazy-loaded Spotify player
+- "Today's artwork": 30 self-hosted public-domain artworks, rotating daily by the visitor's local date
+- Animated arrow linking About to the new sections
+
+### Changed
+- About: updated bio, personal line replaces the interests list, column centered on desktop
+
+---
+
 ## [2.1.0] - 2026-12-21
 
 ### Changed
