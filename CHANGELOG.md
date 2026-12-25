@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.3.0] - 2026-12-25
+
+### Added
+- Name pronunciation in the header
+- Playwright tests, required before merging a PR, including a check for broken stylesheets
+
+### Changed
+- Surname is now spelled Coşar across the page, title, link previews and manifest
+- Header name uses Inter on all screen sizes
+
+---
+
 ## [2.2.1] - 2026-12-25
 
 ### Fixed

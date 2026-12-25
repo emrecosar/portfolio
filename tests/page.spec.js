@@ -20,6 +20,7 @@ test.beforeEach(async ({ page, baseURL }) => {
 test('loads all sections without errors', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByRole('heading', { level: 1, name: data.main.name })).toBeVisible();
+  await expect(page.locator('header').getByText(data.main.pronunciation)).toBeVisible();
   await expect(page.getByRole('heading', { name: data.stayedWithMe[0].title })).toBeVisible();
   for (const { title } of data.favourites) {
     await expect(page.locator('#favourites').getByRole('heading', { name: title })).toBeVisible();

@@ -32,6 +32,13 @@ test('every local stylesheet has a content fingerprint', () => {
   for (const link of links) expect(link).toMatch(/\.css\?v=[0-9a-f]{10}$/);
 });
 
+test('the stylesheets have balanced braces', () => {
+  for (const file of ['default', 'layout', 'media-queries', 'fonts']) {
+    const css = readFileSync(`public/css/${file}.css`, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+    expect(css.split('{').length, `${file}.css`).toBe(css.split('}').length);
+  }
+});
+
 test('custom domain and analytics are kept', () => {
   expect(readFileSync('dist/CNAME', 'utf8').trim()).toBe('emrecosar.com');
   expect(html).toContain('G-0N5C0TE0HR');
