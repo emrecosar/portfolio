@@ -3,8 +3,8 @@
     "name":"Emre Cosar",
     "occupation":"Engineering Manager",
     "description":"Booking.com · Amsterdam",
-    "bio": "15+ years in software, now focused on building teams that build things well. I lead with DORA metrics, coach with empathy, and believe psychological safety is the foundation of high performance. Currently deep in the AI era — exploring how it reshapes delivery, creativity, and what it means to be a great engineer.",
-    "joy": "📚 Bookworm · 🎵 Musicophile · 🎮 Gaming · 🎥 Cineville",
+    "bio": "15+ years in software, now focused on building teams that build things well. I lead with DORA metrics, coach with empathy, and believe psychological safety is the foundation of high performance. Currently deep in the AI era — exploring how it reshapes delivery, creativity, and what it means to be a great engineer. The harder question is how to be a good person, and I’m working on that one too.",
+    "joy": "Away from work, it’s books, music, games and films. A few of them never left me.",
     "social":[
       {
         "name":"github",
@@ -32,5 +32,267 @@
         "className":"fa fa-facebook"
       }
     ]
-  }
+  },
+  "stayedWithMe": [
+    {
+      "title": "Epic Waste of Love and Understanding",
+      "artist": "Ragnar Kjartansson",
+      "details": "Louisiana Museum of Modern Art, Humlebæk, 2023",
+      "link": {
+        "label": "See the exhibition at Louisiana",
+        "url": "https://louisiana.dk/en/exhibition/ragnar-kjartansson/"
+      },
+      "background": "/images/art/background-meadow.jpg"
+    }
+  ],
+  "favourites": [
+    {
+      "icon": "📚",
+      "label": "Bookworm",
+      "title": "Leviathan",
+      "url": "https://www.goodreads.com/book/show/210995.Leviathan",
+      "details": "Paul Auster, 1992",
+      "quote": "Once you turn against yourself, it’s hard not to believe that everyone else is against you, too."
+    },
+    {
+      "icon": "🎵",
+      "label": "Musicophile",
+      "title": "Waiting for the End",
+      "url": "https://open.spotify.com/track/5JHNg1hxZFT7TDEphhM4wj",
+      "details": "Linkin Park, A Thousand Suns, 2010",
+      "quote": "The hardest part of ending is starting again.",
+      "player": "https://open.spotify.com/embed/track/5JHNg1hxZFT7TDEphhM4wj",
+      "bonus": {
+        "quote": "When life leaves us blind, love keeps us kind.",
+        "title": "The Messenger",
+        "url": "https://open.spotify.com/track/0ee40G4B8b2qjY0mWWc6ss"
+      }
+    },
+    {
+      "icon": "🎮",
+      "label": "Gaming",
+      "title": "Prince of Persia: Warrior Within",
+      "details": "Ubisoft, 2004",
+      "quote": "Your journey will not end well. You cannot change your fate. No man can."
+    },
+    {
+      "icon": "🎥",
+      "label": "Cineville",
+      "title": "Fight Club",
+      "details": "David Fincher, 1999",
+      "quote": "You met me at a very strange time in my life."
+    }
+  ],
+  "dailyArt": [
+    {
+      "title": "The Milkmaid",
+      "artist": "Johannes Vermeer",
+      "details": "Rijksmuseum, Amsterdam, c. 1660",
+      "image": "/images/art/the-milkmaid.jpg",
+      "url": "https://en.wikipedia.org/wiki/The_Milkmaid_(Vermeer)"
+    },
+    {
+      "title": "Girl with a Pearl Earring",
+      "artist": "Johannes Vermeer",
+      "details": "Mauritshuis, The Hague, c. 1665",
+      "image": "/images/art/girl-with-a-pearl-earring.jpg",
+      "url": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring"
+    },
+    {
+      "title": "View of Delft",
+      "artist": "Johannes Vermeer",
+      "details": "Mauritshuis, The Hague, c. 1660–61",
+      "image": "/images/art/view-of-delft.jpg",
+      "url": "https://en.wikipedia.org/wiki/View_of_Delft"
+    },
+    {
+      "title": "The Night Watch",
+      "artist": "Rembrandt van Rijn",
+      "details": "Rijksmuseum, Amsterdam, 1642",
+      "image": "/images/art/the-night-watch.jpg",
+      "url": "https://en.wikipedia.org/wiki/The_Night_Watch"
+    },
+    {
+      "title": "The Starry Night",
+      "artist": "Vincent van Gogh",
+      "details": "Museum of Modern Art, New York, 1889",
+      "image": "/images/art/the-starry-night.jpg",
+      "url": "https://en.wikipedia.org/wiki/The_Starry_Night"
+    },
+    {
+      "title": "Almond Blossom",
+      "artist": "Vincent van Gogh",
+      "details": "Van Gogh Museum, Amsterdam, 1890",
+      "image": "/images/art/almond-blossom.jpg",
+      "url": "https://en.wikipedia.org/wiki/Almond_Blossoms"
+    },
+    {
+      "title": "Wheatfield with Crows",
+      "artist": "Vincent van Gogh",
+      "details": "Van Gogh Museum, Amsterdam, 1890",
+      "image": "/images/art/wheatfield-with-crows.jpg",
+      "url": "https://en.wikipedia.org/wiki/Wheatfield_with_Crows"
+    },
+    {
+      "title": "Café Terrace at Night",
+      "artist": "Vincent van Gogh",
+      "details": "Kröller-Müller Museum, Otterlo, 1888",
+      "image": "/images/art/cafe-terrace-at-night.jpg",
+      "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night"
+    },
+    {
+      "title": "Starry Night Over the Rhône",
+      "artist": "Vincent van Gogh",
+      "details": "Musée d'Orsay, Paris, 1888",
+      "image": "/images/art/starry-night-over-the-rhone.jpg",
+      "url": "https://en.wikipedia.org/wiki/Starry_Night_Over_the_Rh%C3%B4ne"
+    },
+    {
+      "title": "The Great Wave off Kanagawa",
+      "artist": "Katsushika Hokusai",
+      "details": "Woodblock print, c. 1831",
+      "image": "/images/art/the-great-wave-off-kanagawa.jpg",
+      "url": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa"
+    },
+    {
+      "title": "Fine Wind, Clear Morning",
+      "artist": "Katsushika Hokusai",
+      "details": "Woodblock print, c. 1830–32",
+      "image": "/images/art/fine-wind-clear-morning.jpg",
+      "url": "https://en.wikipedia.org/wiki/Fine_Wind,_Clear_Morning"
+    },
+    {
+      "title": "Sudden Shower over Shin-Ōhashi Bridge and Atake",
+      "artist": "Utagawa Hiroshige",
+      "details": "Woodblock print, 1857",
+      "image": "/images/art/sudden-shower-over-shin-ohashi-bridge-and-atake.jpg",
+      "url": "https://en.wikipedia.org/wiki/Sudden_Shower_over_Shin-%C5%8Chashi_Bridge_and_Atake"
+    },
+    {
+      "title": "Wanderer above the Sea of Fog",
+      "artist": "Caspar David Friedrich",
+      "details": "Hamburger Kunsthalle, Hamburg, c. 1818",
+      "image": "/images/art/wanderer-above-the-sea-of-fog.jpg",
+      "url": "https://en.wikipedia.org/wiki/Wanderer_Above_the_Sea_of_Fog"
+    },
+    {
+      "title": "The Monk by the Sea",
+      "artist": "Caspar David Friedrich",
+      "details": "Alte Nationalgalerie, Berlin, 1808–10",
+      "image": "/images/art/the-monk-by-the-sea.jpg",
+      "url": "https://en.wikipedia.org/wiki/The_Monk_by_the_Sea"
+    },
+    {
+      "title": "Impression, Sunrise",
+      "artist": "Claude Monet",
+      "details": "Musée Marmottan Monet, Paris, 1872",
+      "image": "/images/art/impression-sunrise.jpg",
+      "url": "https://en.wikipedia.org/wiki/Impression,_Sunrise"
+    },
+    {
+      "title": "The Magpie",
+      "artist": "Claude Monet",
+      "details": "Musée d'Orsay, Paris, 1868–69",
+      "image": "/images/art/the-magpie.jpg",
+      "url": "https://en.wikipedia.org/wiki/The_Magpie_(Monet)"
+    },
+    {
+      "title": "The Scream",
+      "artist": "Edvard Munch",
+      "details": "National Museum, Oslo, 1893",
+      "image": "/images/art/the-scream.jpg",
+      "url": "https://en.wikipedia.org/wiki/The_Scream"
+    },
+    {
+      "title": "The Kiss",
+      "artist": "Gustav Klimt",
+      "details": "Belvedere, Vienna, 1907–08",
+      "image": "/images/art/the-kiss.jpg",
+      "url": "https://en.wikipedia.org/wiki/The_Kiss_(Klimt)"
+    },
+    {
+      "title": "The Hunters in the Snow",
+      "artist": "Pieter Bruegel the Elder",
+      "details": "Kunsthistorisches Museum, Vienna, 1565",
+      "image": "/images/art/the-hunters-in-the-snow.jpg",
+      "url": "https://en.wikipedia.org/wiki/The_Hunters_in_the_Snow"
+    },
+    {
+      "title": "The Fighting Temeraire",
+      "artist": "J. M. W. Turner",
+      "details": "National Gallery, London, 1839",
+      "image": "/images/art/the-fighting-temeraire.jpg",
+      "url": "https://en.wikipedia.org/wiki/The_Fighting_Temeraire"
+    },
+    {
+      "title": "Rain, Steam and Speed",
+      "artist": "J. M. W. Turner",
+      "details": "National Gallery, London, 1844",
+      "image": "/images/art/rain-steam-and-speed.jpg",
+      "url": "https://en.wikipedia.org/wiki/Rain,_Steam_and_Speed_%E2%80%93_The_Great_Western_Railway"
+    },
+    {
+      "title": "Paris Street; Rainy Day",
+      "artist": "Gustave Caillebotte",
+      "details": "Art Institute of Chicago, 1877",
+      "image": "/images/art/paris-street-rainy-day.jpg",
+      "url": "https://en.wikipedia.org/wiki/Paris_Street;_Rainy_Day"
+    },
+    {
+      "title": "A Sunday on La Grande Jatte",
+      "artist": "Georges Seurat",
+      "details": "Art Institute of Chicago, 1884–86",
+      "image": "/images/art/a-sunday-on-la-grande-jatte.jpg",
+      "url": "https://en.wikipedia.org/wiki/A_Sunday_Afternoon_on_the_Island_of_La_Grande_Jatte"
+    },
+    {
+      "title": "Bal du moulin de la Galette",
+      "artist": "Pierre-Auguste Renoir",
+      "details": "Musée d'Orsay, Paris, 1876",
+      "image": "/images/art/bal-du-moulin-de-la-galette.jpg",
+      "url": "https://en.wikipedia.org/wiki/Bal_du_moulin_de_la_Galette"
+    },
+    {
+      "title": "Las Meninas",
+      "artist": "Diego Velázquez",
+      "details": "Museo del Prado, Madrid, 1656",
+      "image": "/images/art/las-meninas.jpg",
+      "url": "https://en.wikipedia.org/wiki/Las_Meninas"
+    },
+    {
+      "title": "The Arnolfini Portrait",
+      "artist": "Jan van Eyck",
+      "details": "National Gallery, London, 1434",
+      "image": "/images/art/the-arnolfini-portrait.jpg",
+      "url": "https://en.wikipedia.org/wiki/Arnolfini_Portrait"
+    },
+    {
+      "title": "The Goldfinch",
+      "artist": "Carel Fabritius",
+      "details": "Mauritshuis, The Hague, 1654",
+      "image": "/images/art/the-goldfinch.jpg",
+      "url": "https://en.wikipedia.org/wiki/The_Goldfinch_(painting)"
+    },
+    {
+      "title": "The Sleeping Gypsy",
+      "artist": "Henri Rousseau",
+      "details": "Museum of Modern Art, New York, 1897",
+      "image": "/images/art/the-sleeping-gypsy.jpg",
+      "url": "https://en.wikipedia.org/wiki/The_Sleeping_Gypsy"
+    },
+    {
+      "title": "Summer Evening on Skagen's Southern Beach",
+      "artist": "P. S. Krøyer",
+      "details": "Skagens Museum, Denmark, 1893",
+      "image": "/images/art/summer-evening-on-skagen-s-southern-beach.jpg",
+      "url": "https://en.wikipedia.org/wiki/Summer_Evening_on_Skagen%27s_Southern_Beach"
+    },
+    {
+      "title": "The Threatened Swan",
+      "artist": "Jan Asselijn",
+      "details": "Rijksmuseum, Amsterdam, c. 1650",
+      "image": "/images/art/the-threatened-swan.jpg",
+      "url": "https://en.wikipedia.org/wiki/The_Threatened_Swan"
+    }
+  ]
 }
