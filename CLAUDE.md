@@ -45,6 +45,15 @@ npm install
 npm run dev      # starts Vite dev server
 ```
 
+## Testing
+
+```bash
+npm test           # production build + all tests (needs Google Chrome installed)
+npm run test:only  # tests only, against the existing /dist
+```
+
+Playwright tests live in `/tests` and run against the production build. The `test` check must pass before a PR can merge to `main`. When you change content or sections, update the tests if they no longer match.
+
 ## Building and deploying
 
 ```bash
