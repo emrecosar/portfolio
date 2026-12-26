@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+  workflow_call: # used by daily-refresh.yml
   workflow_dispatch:
     inputs:
       reason:
@@ -22,6 +23,12 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '20'
+
+      # If Goodreads is down, a daily run stops here and the live site stays as it is.
+      # Other deploys continue with the books saved in the repo.
+      - name: Update currently reading 📚
+        continue-on-error: ${{ github.event_name != 'schedule' }}
+        run: npm run reading
 
       - name: Install and Build 🔧
         run: |
