@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.4.0] - 2026-12-26
+
+### Added
+- "Reading now" in the Bookworm row, taken from the Goodreads currently-reading shelf
+- `npm run reading` and a "Daily refresh" workflow that keep the books up to date
+
+### Changed
+- Content inlined in the page is escaped, so text from outside cannot break the script tag
+
+---
+
 ## [2.3.0] - 2026-12-25
 
 ### Added

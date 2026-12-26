@@ -22,7 +22,9 @@ let html = fs.readFileSync(path.join(root, 'dist/index.html'), 'utf-8');
 // Inject pre-rendered HTML and inline data for hydration (eliminates the JSON fetch on load)
 html = html.replace(
   '<div id="root"></div>',
-  `<div id="root">${appHtml}</div>\n    <script>window.__RESUME_DATA__=${JSON.stringify(data)}</script>`
+  // A function, so "$" in the content is not treated as a replacement pattern. "<" is escaped
+  // so that text such as a book title can never close the script tag.
+  () => `<div id="root">${appHtml}</div>\n    <script>window.__RESUME_DATA__=${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`
 );
 
 fs.writeFileSync(path.join(root, 'dist/index.html'), html);

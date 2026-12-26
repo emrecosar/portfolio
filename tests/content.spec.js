@@ -20,6 +20,15 @@ test('every daily artwork is complete and its image exists', () => {
   }
 });
 
+test('every book being read is complete and its cover exists', () => {
+  const books = data.favourites.flatMap((item) => item.currentlyReading ?? []);
+  for (const book of books) {
+    expect(book.title).toBeTruthy();
+    expect(book.author, book.title).toBeTruthy();
+    if (book.image) expect(existsSync(`public${book.image}`), book.image).toBe(true);
+  }
+});
+
 test('the page is prerendered', () => {
   for (const text of [data.main.name, data.main.occupation, data.stayedWithMe[0].title, data.favourites[0].title]) {
     expect(html).toContain(`>${text}<`);

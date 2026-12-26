@@ -1,6 +1,6 @@
 {
   "name": "portfolio",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "private": true,
   "homepage": "https://emrecosar.com",
   "dependencies": {
@@ -23,6 +23,7 @@
     "preview": "vite preview",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist",
+    "reading": "node scripts/update-reading.mjs",
     "test": "npm run build && playwright test",
     "test:only": "playwright test"
   }

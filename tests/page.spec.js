@@ -25,6 +25,9 @@ test('loads all sections without errors', async ({ page }) => {
   for (const { title } of data.favourites) {
     await expect(page.locator('#favourites').getByRole('heading', { name: title })).toBeVisible();
   }
+  for (const { title } of data.favourites.flatMap((item) => item.currentlyReading ?? [])) {
+    await expect(page.locator('#favourites .reading').getByText(title)).toBeVisible();
+  }
   const art = page.locator('#daily-art img');
   await art.scrollIntoViewIfNeeded();
   await expect.poll(() => art.evaluate((img) => img.naturalWidth)).toBeGreaterThan(0);

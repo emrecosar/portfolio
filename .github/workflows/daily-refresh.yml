@@ -1,0 +1,16 @@
+# Rebuilds the site every day to pick up changes on the Goodreads shelf.
+# Kept apart from "Build and Deploy" because GitHub disables scheduled workflows after
+# 60 days without repository activity, and that must never stop normal deploys.
+name: Daily refresh
+
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    uses: ./.github/workflows/deploy-gh-pages.yml
