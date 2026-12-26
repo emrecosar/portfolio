@@ -53,7 +53,11 @@
       "title": "Leviathan",
       "url": "https://www.goodreads.com/book/show/210995.Leviathan",
       "details": "Paul Auster, 1992",
-      "quote": "Once you turn against yourself, it’s hard not to believe that everyone else is against you, too."
+      "quote": "Once you turn against yourself, it’s hard not to believe that everyone else is against you, too.",
+      "currentlyReading": [
+        {"title":"Yaşamak","author":"Yu Hua","url":"https://www.goodreads.com/book/show/29973074","image":"/images/books/29973074.jpg"},
+        {"title":"Spinoza'nın Sevinci Nereden Geliyor?","author":"Çetin Balanuye","url":"https://www.goodreads.com/book/show/34211892","image":"/images/books/34211892.jpg"}
+      ]
     },
     {
       "icon": "🎵",
