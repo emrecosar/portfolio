@@ -13,8 +13,8 @@ React 18 + Vite 5, prerendered to static HTML, served by GitHub Pages behind Clo
 
 | Section | Component | Content in `public/resumeData.json` |
 |---|---|---|
-| Header: name, pronunciation, role, social links | `Header.jsx` | `main` |
-| About: bio, personal line, arrow down | `About.jsx` | `main.bio`, `main.joy` |
+| Header: name, pronunciation | `Header.jsx` | `main` |
+| About: bio, social links, personal line, arrow down | `About.jsx` | `main.bio`, `main.joy` |
 | Things that stayed with me | `StayedWithMe.jsx` | `stayedWithMe` |
 | Favourites: book, music, game, film | `Favourites.jsx` | `favourites` |
 | Reading now, inside the Bookworm row | `Favourites.jsx` | `favourites[].currentlyReading` (generated) |
@@ -62,7 +62,7 @@ Use Node 20. Emre's Mac runs macOS 12, which limits both Node and Playwright ver
 ### Style
 
 - Quiet and personal, museum-label feel: generous type, few colours, no clutter or large empty gaps, especially on mobile.
-- Plain, short text in Emre's voice. The surname is spelled **Coşar**.
+- Plain, short text in Emre's voice. No em dashes in site text. The surname is spelled **Coşar**.
 - Prefer building something native to the site over pasting in a third-party widget.
 
 ## Automation
@@ -108,6 +108,7 @@ Use Node 20. Emre's Mac runs macOS 12, which limits both Node and Playwright ver
 | YouTube link and photo for the Kjartansson piece | Link removed. The photo is copyrighted, so a public-domain landscape is used instead |
 | Goodreads widget | Data used, widget box not embedded |
 | Spotify "now listening" or top songs | Rejected. The single-song player stays |
+| Job title and employer in the header | Removed. The bio only mentions Amsterdam |
 | Audio button for the name pronunciation | Not needed; text only |
 | Automated commits to avoid GitHub's 60-day pause | Rejected; re-enable by hand |
 | Node 20 deprecation warning in GitHub Actions | Known, ignored for now |

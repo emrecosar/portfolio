@@ -30,7 +30,7 @@ test('every book being read is complete and its cover exists', () => {
 });
 
 test('the page is prerendered', () => {
-  for (const text of [data.main.name, data.main.occupation, data.stayedWithMe[0].title, data.favourites[0].title]) {
+  for (const text of [data.main.name, data.main.bio, data.stayedWithMe[0].title, data.favourites[0].title]) {
     expect(html).toContain(`>${text}<`);
   }
 });

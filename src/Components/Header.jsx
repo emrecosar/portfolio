@@ -4,7 +4,7 @@ import { Link } from 'react-scroll';
 function Header({ data }) {
   if (!data) return null;
 
-  const { name, pronunciation, occupation, description } = data;
+  const { name, pronunciation } = data;
 
   return (
     <header id="home">
@@ -14,11 +14,6 @@ function Header({ data }) {
           {pronunciation && (
             <p className="pronunciation animate-fade-in-up animate-delay-1">say &ldquo;{pronunciation}&rdquo;</p>
           )}
-          <h2 className="animate-fade-in-up animate-delay-1">
-            <span>{occupation}</span>
-            <br />
-            <span>{description}</span>
-          </h2>
         </div>
       </div>
 
