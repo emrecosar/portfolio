@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.5.0] - 2026-12-27
+
+### Changed
+- More personal bio: a lighter first line, and a new line about numbers and safety
+
+### Removed
+- Job title and company from the header
+
+---
+
 ## [2.4.0] - 2026-12-26
 
 ### Added
